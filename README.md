@@ -37,7 +37,7 @@ Eat. Sleep. Code. Debug. Repeat. ☕🚀
 
 ## 📚 Teaching Repositories
 
-- [Machine Learning Course](https://github.com/aproot-en/Machine-Learning-Course)
+- [Machine Learning](https://github.com/aproot-en/Machine-Learning-Course)
 - [Advanced Topics in Computer Software Course](https://github.com/aproot-en/Advanced-Topic-in-Computer-Software-Course)
 
 ## 🔗 Academic Profiles
